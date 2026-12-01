@@ -1,3 +1,4 @@
+<!--
 The source code of Step-Wise Incomplete Multi-View Clustering through Joint Utilization of Structure and Completion Graphs.
 
 Data is available at https://github.com/ChuanbinZhang/Multi-view-datasets.
@@ -15,3 +16,5 @@ doi = {https://doi.org/10.1016/j.inffus.2026.104268},
 url = {https://www.sciencedirect.com/science/article/pii/S1566253526001478},
 author = {Qingyang Shu and Mingchang Cheng and Jianmei Ren and Tiefeng Ma and Aihua Han}
 }
+-->
+Data is available at https://github.com/ChuanbinZhang/Multi-view-datasets.
